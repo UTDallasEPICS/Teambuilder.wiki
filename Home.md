@@ -1,4 +1,4 @@
-#### Welcome to the UTDesign EPICS Teambuilder Wiki!
+Welcome to the UTDesign EPICS Teambuilder Wiki!
 
 # Background and Introduction
 
