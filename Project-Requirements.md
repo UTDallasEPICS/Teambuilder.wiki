@@ -1,4 +1,2 @@
-### Project Requirements
-
 # General Requirements
 
