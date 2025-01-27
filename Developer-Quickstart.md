@@ -5,7 +5,7 @@
 ### Teambuilder Subsections:
 - Team Formation
 - S.C.I.P.E. (GitHub/Discord)
-- Demographics
+- Database/Dashboard
 
 ### TODO:
 - Merge any branches that need to be updated with Main
