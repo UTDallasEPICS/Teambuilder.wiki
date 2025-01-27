@@ -2,7 +2,10 @@
 
 [Project Tech Stack](https://github.com/UTDallasEPICS/Teambuilder?tab=readme-ov-file#tech-stack)
 
-
+### Teambuilder Subsections:
+- Team Formation
+- S.C.I.P.E. (GitHub/Discord)
+- Demographics
 
 ### TODO:
 - Merge any branches that need to be updated with Main
