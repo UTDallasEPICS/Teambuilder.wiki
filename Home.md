@@ -2,7 +2,7 @@
 
 # What is Teambuilder
 
-Teambuilder is a website designed to serve as the core administrative system for the EPICS team, streamlining project assignments and data management.
+Teambuilder is a web-based platformed developed to function as the core administrative system for the EPICS team, streamlining project assignments and data management. 
 
 # What is Teambuilder designed to do?
 
