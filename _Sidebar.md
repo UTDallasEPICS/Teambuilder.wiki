@@ -2,6 +2,7 @@
 
 * [**Home**](https://github.com/UTDallasEPICS/Teambuilder/wiki)
 * [**Developer Quickstart**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Developer-Quickstart)
+* [**Bugs List**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Bugs)
 
 **Website Functionality**
 
