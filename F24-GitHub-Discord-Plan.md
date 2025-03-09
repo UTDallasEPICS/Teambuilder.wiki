@@ -1,13 +1,13 @@
 ### **Quick Access**
-* [**What Is EPICS?**]()
-* [**The Problem**]()
-* [**Planned Development**]()
-* [**Timeline**]()
-* [**Future Development**]()
-* [**Project Management**]()
-* [**Project Partner**]()
-* [**Roles & Responsibilities**]()
-* [**Acceptance Criteria**]()
+* [**What Is EPICS?**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#what-is-epics)
+* [**The Problem**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#the-problem
+* [**Planned Development**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#planned-development)
+* [**Timeline**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#current-timeline)
+* [**Future Development**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#future-development)
+* [**Project Management**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#project-management)
+* [**Project Partner**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#project-partner)
+* [**Roles & Responsibilities**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#roles--responsibilities)
+* [**Acceptance Criteria**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#acceptance-criteria)
 
 
 
