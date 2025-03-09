@@ -3,7 +3,7 @@
 * [**Home**](https://github.com/UTDallasEPICS/Teambuilder/wiki)
 * [**Developer Quickstart**]()
 
-**Website Functionality
+**Website Functionality**
 
 * [**Algorithm Setup**]()
 * [**Pages & Functions**]()
