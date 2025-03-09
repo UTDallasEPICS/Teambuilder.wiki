@@ -1,6 +1,10 @@
 ![image](https://github.com/user-attachments/assets/414d2a94-899d-4fbd-9501-0e7cfc444da0)
 
-_UTDesign®'s [EPICS course](https://epics.utdallas.edu/) is a service-learning program that allows students to work on real problems while addressing the needs within the local or global community. Through this program, non-profit organizations partner with a team of UT Dallas students to receive the technical expertise they need to solve a problem that greatly benefits the community._
+_UTDesign®'s [EPICS course](https://epics.utdallas.edu/) is a service-learning program that
+allows students to work on real problems while addressing the needs within the local or 
+global community. Through this program, non-profit organizations partner with a team of UT 
+Dallas students to receive the technical expertise they need to solve a problem that greatly 
+benefits the community._
 
 # What is Teambuilder
 
