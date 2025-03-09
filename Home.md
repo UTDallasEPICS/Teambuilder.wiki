@@ -1,14 +1,16 @@
 Welcome to the UTDesign EPICS Teambuilder Wiki!
 
-# Background and Introduction
+# What is Teambuilder
 
-The project will be a full-stack application using ReactJS and Next.js. There will be a landing page with interactive buttons instructing the user to “click” to upload the necessary data files for EPICS’ team formations. There has to be a satisfactory UI agreed upon by the development team and project partner, and UX to make sure the program can’t be easily broken. The important aspect of the Team Formation project is building an algorithm to form teams of 5-6 per project based on the dummy data provided by the project partner; the algorithm will need to be approved by the dev team. The goal of this project is to build weighted teams for EPICS’ future projects using newer data sets (student information and project preferences). The dev team will make plans and organize tasks each week to build the application step-by-step and seek guidance from mentors. 
+Teambuilder is a website designed to serve as the core administrative system for the EPICS team, streamlining project assignments and data management.
+
+At its core, Teambuilder aims to reduce the administrative burden on EPICS professors by automating the student-to-project assignment process. Normally this task, when done manually, takes days to complete, consuming valuable time at the start of each semester. With Teambuilder, however, this process is reduced to mere seconds. Professors simply upload a CSV file containing student information and their top three project choices. The system then processes this data using a custom algorithm, determining the optimal project placements. The results are available both as a downloadable file and as an interactive display on the website.
+
+Beyond project assignments, Teambuilder also functions as a robust database system, enabling the storage, retrieval, and long-term tracking of project records. This ensures that every project in EPICS—from its inception to the present and beyond—is documented and easily accessible. As EPICS continues to grow, this database will serve as a vital resource for maintaining an organized history of potentially hundreds of projects.
+
+Additionally, Teambuilder facilitates the management and visualization of demographic data. By parsing another CSV file, the system generates clear, structured graphs that provide insights into student demographics, offering a comprehensive overview of EPICS participation over time.
 
 
 # Project Partner
 
-UTDesign, the senior capstone program at the Jonsson School of Engineering and Computer Science, proudly collaborates with us as a project partner. With a focus on real-world problem-solving, the program engages over 441 companies, facilitating hands-on learning experiences for 8,697 students who have completed a total of 1,288 corporate-sponsored projects.
-
-The heart of innovation lies within the expansive UTDesign Studio, offering more than 40,000 square feet of space for ideation, fabrication, assembly, testing, and collaboration. The studio serves as a central hub, bringing together students from UTDesign Capstone, EPICS, Makerspace, Startup, and various on-campus internship programs. UTDesign's enduring success is underscored by its commitment to providing students with practical skills and contributing groundbreaking solutions to the fields of engineering and computer science.
-
-This program will provide an effective way to form project teams based on seniority, majors, preferences, gender, and more. It will also serve to automate processes such as assigning project teams to their respected Discord channel and Github repository. 
+UTDesign®'s [EPICS course](https://epics.utdallas.edu/) is a service-learning program that allows students to work on real problems while addressing the needs within the local or global community. Through this program, non-profit organizations partner with a team of UT Dallas students to receive the technical expertise they need to solve a problem that greatly benefits the community.
