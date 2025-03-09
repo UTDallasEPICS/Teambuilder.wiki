@@ -19,3 +19,5 @@
 * [**[F24] Demographics Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-Demographics-Plan)
 
 **Resources**
+
+* [**S.C.I.P.E. Wiki**](https://github.com/AlexQuigley/S.C.I.P.E/wiki)
