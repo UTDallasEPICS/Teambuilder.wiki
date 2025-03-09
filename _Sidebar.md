@@ -14,8 +14,8 @@
 
 * [**[S25] Team Formation Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Team-Formation-Plan)
 * [**[S25] Demographics Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Demographics-Plan)
-* [**[F24] Team Formation Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S24-Team-Formation-Plan)
-* [**[F24] GitHub/Discord Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S24-GitHub/Discord-Plan)
-* [**[F24] Demographics Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S24-Demographics-Plan)
+* [**[F24] Team Formation Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-Team-Formation-Plan)
+* [**[F24] GitHub/Discord Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub/Discord-Plan)
+* [**[F24] Demographics Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-Demographics-Plan)
 
 **Resources**
