@@ -1,4 +1,4 @@
-Welcome to the UTDesign EPICS Teambuilder Wiki!
+![image](https://github.com/user-attachments/assets/414d2a94-899d-4fbd-9501-0e7cfc444da0)
 
 # What is Teambuilder
 
