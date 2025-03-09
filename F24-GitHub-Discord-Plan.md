@@ -1,6 +1,6 @@
 ### **Quick Access**
 * [**What Is EPICS?**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#what-is-epics)
-* [**The Problem**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#the-problem
+* [**The Problem**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#the-problem)
 * [**Planned Development**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#planned-development)
 * [**Timeline**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#current-timeline)
 * [**Future Development**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan#future-development)
