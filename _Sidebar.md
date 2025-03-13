@@ -10,7 +10,6 @@
 * [**Pages & Functions**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Pages)
 * [**Database**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Database)
 * [**APIs**](https://github.com/UTDallasEPICS/Teambuilder/wiki/APIs)
-* [**S.C.I.P.E.**](https://github.com/AlexQuigley/S.C.I.P.E/wiki)
 * [**Demographics**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Demographics)
 
 **Project Plans**
