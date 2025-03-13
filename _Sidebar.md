@@ -9,6 +9,7 @@
 * [**Algorithm Setup**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Algorithm)
 * [**Pages & Functions**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Pages)
 * [**Database**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Database)
+* [**APIs**](https://github.com/UTDallasEPICS/Teambuilder/wiki/APIs)
 * [**Demographics**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Demographics)
 
 **Project Plans**
