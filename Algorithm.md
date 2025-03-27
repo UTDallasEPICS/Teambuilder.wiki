@@ -38,7 +38,7 @@ Each `Project` object includes:
 **TeamAssignments**
 A mapping (record) that links project names (as keys) to arrays of assigned `Student` objects.
 
-# Initial Student Sort
+# Student Sort
 
 ### Initialization:
 Creates an empty team (array) for each project.  
