@@ -67,16 +67,7 @@
 
 ## Demographics Page:
 
-* This page should be able to properly display information relating to:
-  * Gender
-  * Ethnicity
-  * Major
-  * Seniority (Freshman, Sophomore, Junior, Senior)
-* Verify the csv parser properly works (this is a unique CSV so it has its own parser)
-  * This is actually an Excel sheet, which I (Isaac) have been told can’t be parsed as a CSV
-* Import button functionality
-* Integrate database storage of parsed data
-* Bar graphs should be stackable by semester and race
+* Bars displaying data evaluating to relatively small values do not display numbers above the bars, but they should display numbers.
 
 ## S.C.I.P.E. Page:
 
