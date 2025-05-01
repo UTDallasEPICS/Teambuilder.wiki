@@ -17,4 +17,4 @@ Each workflow should list the pages involved
 
 ## Third-Party Integrations
 
-* The Demographics page makes use of a single table in the overall Teambuilder database. It does this using Prisma.
+* The Demographics page makes use of a single table in the overall Teambuilder database. It does this using [Prisma](https://www.prisma.io/docs), which simplifies database functionality and acts as an interface between JavaScript and the database. However, this only tentatively counts as a third-party integration, so no additional page is necessary.
