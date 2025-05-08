@@ -1,16 +1,16 @@
 # Additional Documentation
 
-## List of user workflows:
-
-* [Data Visualization](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Visualization)
-
-* [Data Import](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Import)
-
 ## User roles and what each is able to do:
 
 *EPICS Team member*
 
 * A member of the internal EPICS staff. Concerned with tracking EPICS' demographic statistics and how they change over time.
+
+## List of user workflows:
+
+* [Data Visualization](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Visualization)
+
+* [Data Import](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Import)
 
 ## Third-Party Integrations
 
