@@ -1,7 +1,5 @@
 # Data Visualization Workflow
 
-***
-
 User: EPICS team (EPICS staff)
 
 ***
