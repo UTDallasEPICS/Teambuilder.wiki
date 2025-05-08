@@ -4,6 +4,10 @@ User: EPICS team (EPICS staff)
 
 ***
 
+**Pages involved:** [Demographics](https://github.com/UTDallasEPICS/Teambuilder/wiki/Demographics)
+
+***
+
 **1. Click "Import File"**
 
 ***
