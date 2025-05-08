@@ -4,7 +4,7 @@
 
 * [Data Visualization](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Visualization)
 
-* Data Import
+* [Data Import](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Import)
 
 Each workflow should have a corresponding wiki page, linked in the list, that either contains the workflow information or a TODO.
 Each workflow should list the pages involved
