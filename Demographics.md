@@ -2,7 +2,7 @@
 
 ## List of user workflows:
 
-* Data Visualization
+* [Data Visualization](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Visualization)
 
 * Data Import
 
