@@ -1,4 +1,7 @@
 # Data Visualization Workflow
+
+User: EPICS team (EPICS staff)
+
 **1. "Time Period": Select a time period (either continuous or semester-based)**
 
 "Continuous" time periods specify a bounds-inclusive time period, including:
