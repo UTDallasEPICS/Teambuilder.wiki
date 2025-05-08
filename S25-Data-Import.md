@@ -1,5 +1,7 @@
 # Data Import
 
+User: EPICS team (EPICS staff)
+
 1. Click "Import File"
 2. Select the correct spreadsheet from the dialog
 
