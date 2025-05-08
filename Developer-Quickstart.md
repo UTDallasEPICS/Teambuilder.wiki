@@ -234,7 +234,7 @@ bun run preview
 
 ## Possible Setup Bugs:
 
-It has been known that some errors may come up when developing this application on Apple machines, follow these install steps to fix any issues:
+It has been known that some errors may come up when developing this application on Apple machines; follow these install steps to fix any issues:
 
 ```bash
 # Run the following commands one at a time:
