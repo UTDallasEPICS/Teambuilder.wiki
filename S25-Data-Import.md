@@ -1,6 +1,6 @@
 # Data Import
 
-User: EPICS team (EPICS staff)
+User: EPICS Team member (EPICS staff)
 
 ***
 
