@@ -1,6 +1,10 @@
 # Data Visualization Workflow
 
+***
+
 User: EPICS team (EPICS staff)
+
+***
 
 **1. "Time Period": Select a time period (either continuous or semester-based)**
 
