@@ -4,6 +4,11 @@ User: EPICS team (EPICS staff)
 
 ***
 
+**Pages involved:**
+[Demographics](https://github.com/UTDallasEPICS/Teambuilder/wiki/Demographics)
+
+***
+
 **1. "Time Period": Select a time period (either continuous or semester-based)**
 
 "Continuous" time periods specify a bounds-inclusive time period, including:
