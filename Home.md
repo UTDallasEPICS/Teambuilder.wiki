@@ -1,6 +1,6 @@
 ![image](https://github.com/user-attachments/assets/414d2a94-899d-4fbd-9501-0e7cfc444da0)
 
-# What is Teambuilder
+# What is Teambuilder?
 
 Teambuilder is a web-based platformed developed to function as the core administrative system for the EPICS team, streamlining project assignments and data management. 
 
