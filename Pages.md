@@ -8,6 +8,6 @@ This page is where the EPICS team can upload, search, and edit the current datab
 This page is where the EPICS team can generate and view charts regarding demographic data of students enrolled in EPICS, as well as upload Excel sheets to update the version of the demographic data stored in the database. Demographic data tracks gender, ethnicity, and total enrollment in all sections of EPCS since spring 2016.
 
 Here is an example of what the Demographics page looks like after generating the graph:
-<img width="941" alt="EPICS demographics page" src="https://github.com/user-attachments/assets/1eccab06-8865-4608-9167-6dd52f9a268f" />
+<img width="934" alt="EPICS demographics page" src="https://github.com/user-attachments/assets/d3698ae3-15dd-4b6c-a539-41aeef482675" />
 
 You can read more about the Demographics page [here](https://github.com/UTDallasEPICS/Teambuilder/wiki/Demographics).
