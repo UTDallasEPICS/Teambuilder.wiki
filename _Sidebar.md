@@ -12,6 +12,10 @@
 * [**APIs**](https://github.com/UTDallasEPICS/Teambuilder/wiki/APIs)
 * [**Demographics**](https://github.com/UTDallasEPICS/Teambuilder/wiki/Demographics)
 
+**Demographics Workflows**
+* [**[S25] Data Visualization**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Visualization)
+* [**[S25] Data Import**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Import)
+
 **Project Plans**
 
 * [**[S25] Team Formation Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Team-Formation-Plan)
@@ -19,10 +23,6 @@
 * [**[F24] Team Formation Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-Team-Formation-Plan)
 * [**[F24] GitHub/Discord Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-GitHub-Discord-Plan)
 * [**[F24] Demographics Plan**](https://github.com/UTDallasEPICS/Teambuilder/wiki/F24-Demographics-Plan)
-
-**Demographics Workflows**
-* [**[S25] Data Visualization**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Visualization)
-* [**[S25] Data Import**](https://github.com/UTDallasEPICS/Teambuilder/wiki/S25-Data-Import)
 
 **Resources**
 
