@@ -105,8 +105,6 @@
 
 # Data Visualization Workflow
 
-***
-
 **1. "Time Period": Select a time period (either continuous or semester-based)**
 
 "Continuous" time periods specify a bounds-inclusive time period, including:
@@ -159,8 +157,6 @@ This allows selection between:
 **7. "Submit": Fetch and display data as specified**
 
 # Data Import Workflow
-
-***
 
 **1. Click "Import File"**
 
