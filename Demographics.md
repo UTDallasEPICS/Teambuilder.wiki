@@ -6,7 +6,7 @@
 
 * A member of the internal EPICS staff. Concerned with tracking EPICS' demographic statistics and how they change over time.
 
-## Team Database/Dashboard
+## Demographics Display/UI Functionality
 
 ### 1. **Filter Management**
 
