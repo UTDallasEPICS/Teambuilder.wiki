@@ -31,7 +31,21 @@ Editing
     - `` selectedStudent ``
     - The main `` students `` array
 
+Filter Configuration
 
+All filter states are stored in a `` filters `` object, which the table updates reactively.
+
+Selectable Values
+
+The following lists define valid options for filters and edit controls:
+- Majors: CS, SE, EE, ME, BME, DS, CE, Systems, Other
+- Years: Freshman, Sophomore, Junior, Senior
+- Statuses: ACTIVE, INACTIVE
+
+Derived Fields
+
+- `` fullName `` is created by computing `` "LastName, FirstName" `` from each student.
+- Year and Status display functions ensure values appear in a user-friendly format.
 
 
 
