@@ -1,7 +1,7 @@
 # Students Page
 Overview
-The Students page manages the display, filtering, uploading, and editing of student records.
-When the page loads, it retrieves an initial list of students from the backend and displays them in a searchable, filterable table. Users can also upload student data from an external file, select a student to view details in a modal, and edit that student’s information. Changes can be saved back to the server.
+
+The Students page manages the display, filtering, uploading, and editing of student records. When the page loads, it retrieves an initial list of students from the backend and displays them in a searchable, filterable table. Users can also upload student data from an external file, select a student to view details in a modal, and edit that student’s information. Changes can be saved back to the server.
 
 Initial Load
 
@@ -28,8 +28,8 @@ Editing
 - The modal switches into edit mode.
 - Clicking “Save” sends a PUT request to `` api/students/:id `` with the updated data.
 - On success, the updated student replaces the old data in both:
-* selectedStudent
-* The main students array
+    * `` selectedStudent ``
+    * The main `` students `` array
 
 
 
