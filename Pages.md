@@ -1,5 +1,7 @@
 # Students Page
-This Students page:
+Overview
+The Students page manages the display, filtering, uploading, and editing of student records.
+When the page loads, it retrieves an initial list of students from the backend and displays them in a searchable, filterable table. Users can also upload student data from an external file, select a student to view details in a modal, and edit that student’s information. Changes can be saved back to the server.
 
 - Loads a list of students from your backend (api/students) when the page opens.
 - Shows them in a scrollable table with:
