@@ -1,7 +1,7 @@
 # Students Page
 This Students page:
 
-Loads a list of students from your backend (api/students) when the page opens.
+*Loads a list of students from your backend (api/students) when the page opens.
 
 Shows them in a scrollable table with:
 
