@@ -47,6 +47,30 @@ Derived Fields
 - `` fullName `` is created by computing `` "LastName, FirstName" `` from each student.
 - Year and Status display functions ensure values appear in a user-friendly format.
 
+* Role of handleParsed()
+
+When the upload component finishes parsing, it passes an array of raw student entries.
+handleParsed() converts each entry into the structure expected by the table.
+
+Transformation Steps
+
+For each uploaded record:
+
+Split the student's combined name into:
+
+firstName
+
+lastName
+
+Map each field from the upload format into the Student model.
+
+Assign default values (e.g., null) where data is not provided.
+
+Replace the current students array with the formatted results.
+
+Update the student count.
+
+This ensures the table reflects the uploaded data immediately, without needing a page refresh.
 
 
 # Projects Page
