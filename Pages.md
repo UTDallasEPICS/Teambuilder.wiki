@@ -57,9 +57,9 @@ Transformation Steps
 For each uploaded record:
 
 1. Split the student's combined name into:
- - `` firstName ``
+      - `` firstName ``
 
- - `` lastName ``
+      - `` lastName ``
 2. Map each field from the upload format into the Student model.
 3. Assign default values (e.g., null) where data is not provided.
 4. Replace the current `` students `` array with the formatted results.
