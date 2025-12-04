@@ -3,18 +3,35 @@ Overview
 The Students page manages the display, filtering, uploading, and editing of student records.
 When the page loads, it retrieves an initial list of students from the backend and displays them in a searchable, filterable table. Users can also upload student data from an external file, select a student to view details in a modal, and edit that student’s information. Changes can be saved back to the server.
 
-- Loads a list of students from your backend (api/students) when the page opens.
-- Shows them in a scrollable table with:
-- Search by name and NetID
-- Filter by major, year, and status
-- Lets you upload students from a file using FileUploadButton
-(The upload parses the file and replaces the table with the uploaded students.)
-- Lets you click a student (via selection) to open a modal card.
+Initial Load
 
-Inside the modal, you can:
-- View the student’s details
-- Click Edit to change them
-- Click Save to send updates to api/students/:id (PUT) and update the table.
+- When the component mounts, it fetches student data from api/students.
+- The list is stored in a reactive students array.
+- A computed property (studentsWithFullName) augments each student record with a derived fullName field.
+- A separate count (studentCount) keeps track of the number of students.
+
+After Upload
+
+- The user uploads a student file through the FileUploadButton.
+- The upload component parses the file and emits a dataParsed event.
+- The parent page receives the parsed data and transforms each record into the required Student structure.
+- The entire student list is replaced with the uploaded data.
+
+Selection
+
+- Clicking on a table row sets `` selectedStudent. ``
+- When selectedStudent is not null, the detail modal opens.
+
+Editing
+
+- Clicking “Edit” populates editedStudent with a copy of the selected student.
+- The modal switches into edit mode.
+- Clicking “Save” sends a PUT request to api/students/:id with the updated data.
+- On success, the updated student replaces the old data in both:
+
+selectedStudent
+
+The main students array
 
 
 
