@@ -14,6 +14,20 @@ Inside the modal, you can:
 - Click Edit to change them
 - Click Save to send updates to api/students/:id (PUT) and update the table.
 
+Overlay + main layout
+''.overlay(v-if="selectedStudent" @click="closeModal")
+.centered-row.shaded-card.p-10.m-10.h-full
+  .centered-col.relative.h-full.gap-4''
+
+''.overlay''
+
+Shows a dark background only when a student is selected ''(v-if="selectedStudent")''.
+
+Clicking it calls closeModal(), which closes the student detail modal.
+
+''.centered-row.shaded-card...'' and ''.centered-col...''
+Layout and styling for the main Students page content.
+
 # Projects Page
 # Generate Teams Page
 # S.C.I.P.E Page
