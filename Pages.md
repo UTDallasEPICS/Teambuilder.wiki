@@ -19,19 +19,17 @@ After Upload
 
 Selection
 
-- Clicking on a table row sets `` selectedStudent. ``
-- When selectedStudent is not null, the detail modal opens.
+- Clicking on a table row sets `` selectedStudent ``.
+- When `` selectedStudent `` is not null, the detail modal opens.
 
 Editing
 
-- Clicking “Edit” populates editedStudent with a copy of the selected student.
+- Clicking “Edit” populates `` editedStudent `` with a copy of the selected student.
 - The modal switches into edit mode.
-- Clicking “Save” sends a PUT request to api/students/:id with the updated data.
+- Clicking “Save” sends a PUT request to `` api/students/:id `` with the updated data.
 - On success, the updated student replaces the old data in both:
-
-selectedStudent
-
-The main students array
+ - selectedStudent
+ - The main students array
 
 
 
