@@ -1,5 +1,26 @@
 # Students Page
-This page is where the EPICS team can upload, search, and edit the current database of all students. This page will also be able to pull up student lists from previous semesters as well.
+This Students page:
+
+Loads a list of students from your backend (api/students) when the page opens.
+
+Shows them in a scrollable table with:
+
+Search by name and NetID
+
+Filter by major, year, and status
+
+Lets you upload students from a file using FileUploadButton
+(the upload parses the file and replaces the table with the uploaded students).
+
+Lets you click a student (via selection) to open a modal card.
+
+Inside the modal, you can:
+
+View the student’s details
+
+Click Edit to change them
+
+Click Save to send updates to api/students/:id (PUT) and update the table.
 # Projects Page
 # Generate Teams Page
 # S.C.I.P.E Page
