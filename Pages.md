@@ -15,9 +15,9 @@ Inside the modal, you can:
 - Click Save to send updates to api/students/:id (PUT) and update the table.
 
 Overlay + main layout
-''.overlay(v-if="selectedStudent" @click="closeModal")
+'' .overlay(v-if="selectedStudent" @click="closeModal")
 .centered-row.shaded-card.p-10.m-10.h-full
-  .centered-col.relative.h-full.gap-4''
+  .centered-col.relative.h-full.gap-4 ''
 
 ''.overlay''
 
