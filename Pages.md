@@ -28,8 +28,8 @@ Editing
 - The modal switches into edit mode.
 - Clicking “Save” sends a PUT request to `` api/students/:id `` with the updated data.
 - On success, the updated student replaces the old data in both:
-    * `` selectedStudent ``
-    * The main `` students `` array
+    - `` selectedStudent ``
+    - The main `` students `` array
 
 
 
