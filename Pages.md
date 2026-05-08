@@ -1,80 +1,270 @@
-# Students Page
-Overview
+# Pages
 
-The Students page manages the display, filtering, uploading, and editing of student records. When the page loads, it retrieves an initial list of students from the backend and displays them in a searchable, filterable table. Users can also upload student data from an external file, select a student to view details in a modal, and edit that student’s information. Changes can be saved back to the server.
+## Overview
 
-Initial Load
+This document describes the current page routes, behavior, and data flow in Teambuilder.
 
-- When the component mounts, it fetches student data from api/students.
-- The list is stored in a reactive students array.
-- A computed property (studentsWithFullName) augments each student record with a derived fullName field.
-- A separate count (studentCount) keeps track of the number of students.
+Primary routes are defined by files in [pages](pages), and sidebar navigation is configured in [components/Navbar.vue](components/Navbar.vue).
 
-After Upload
+Current primary nav links:
+- Projects
+- Partners
+- Students
+- Generate Teams
+- Teams
+- Demographics (newDemographics route)
+- S.C.I.P.E. Bot
+- GitHub Bot
 
-- The user uploads a student file through the FileUploadButton.
-- The upload component parses the file and emits a dataParsed event.
-- The parent page receives the parsed data and transforms each record into the required Student structure.
-- The entire student list is replaced with the uploaded data.
+## Route Map
 
-Selection
+- Home redirect: [pages/index.vue](pages/index.vue)
+- Projects: [pages/projects.vue](pages/projects.vue)
+- Partners: [pages/partners.vue](pages/partners.vue)
+- Students: [pages/students.vue](pages/students.vue)
+- Generate Teams: [pages/generate-teams.vue](pages/generate-teams.vue)
+- Teams: [pages/teams.vue](pages/teams.vue)
+- Legacy Demographics: [pages/Demographics.vue](pages/Demographics.vue)
+- New Demographics: [pages/newDemographics.vue](pages/newDemographics.vue)
+- S.C.I.P.E.: [pages/SCIPE.vue](pages/SCIPE.vue)
+- GitHub Bot: [pages/github.vue](pages/github.vue)
 
-- Clicking on a table row sets `` selectedStudent ``.
-- When `` selectedStudent `` is not null, the detail modal opens.
+## Home Page
 
-Editing
+File: [pages/index.vue](pages/index.vue)
 
-- Clicking “Edit” populates `` editedStudent `` with a copy of the selected student.
-- The modal switches into edit mode.
-- Clicking “Save” sends a PUT request to `` api/students/:id `` with the updated data.
-- On success, the updated student replaces the old data in both:
-    - `` selectedStudent ``
-    - The main `` students `` array
+Behavior:
+- Immediately redirects to the Projects page.
+- Uses a 301 redirect to /projects.
 
-Filter Configuration
+## Students Page
 
-All filter states are stored in a `` filters `` object, which the table updates reactively.
+File: [pages/students.vue](pages/students.vue)
 
-Selectable Values
+Purpose:
+- Manage student roster, CSV import workflows, filtering, editing, deletion, and export.
 
-The following lists define valid options for filters and edit controls:
-- Majors: CS, SE, EE, ME, BME, DS, CE, Systems, Other
-- Years: Freshman, Sophomore, Junior, Senior
-- Statuses: ACTIVE, INACTIVE
+Current behavior:
+- On mount, loads students and semesters from:
+  - GET /api/students
+  - GET /api/semesters
+- Displays a filterable DataTable with derived full name and day tabs:
+  - All
+  - Wednesday
+  - Thursday
+- Supports row selection with a modal for details and editing.
+- Saves edits via PUT to student endpoint by id.
+- Supports single student delete and bulk clear of all students.
+- Supports CSV export of visible students.
 
-Derived Fields
+Upload flows:
+- Merge upload
+  - POST /api/students with transformed CSV rows
+- Replace upload
+  - DELETE /api/students (optionally by meeting day), then POST /api/students
+- Bid response CSV upload path
+  - Detects bid response columns and posts to POST /api/bids
+- Supports day-forced uploads (Wednesday or Thursday variants).
 
-- `` fullName `` is created by computing `` "LastName, FirstName" `` from each student.
-- Year and Status display functions ensure values appear in a user-friendly format.
+Additional controls:
+- Download template CSV
+- Clear students
+- Clear entire database button path exists in page logic and calls POST /api/database/reset
 
-Role of handleParsed()
+## Projects Page
 
-When the upload component finishes parsing, it passes an array of raw student entries.
-handleParsed() converts each entry into the structure expected by the table.
+File: [pages/projects.vue](pages/projects.vue)
 
-Transformation Steps
+Purpose:
+- Manage project list, project metadata, semester views, meeting-day filtering, bulk updates, CSV import/replace, and deletion.
 
-For each uploaded record:
+Current behavior:
+- On mount, loads:
+  - GET /api/projects
+  - GET /api/semesters
+- Supports view by semester and day tab filtering.
+- DataTable filters for name, partner, meeting day, status, and type.
+- Row click opens project detail modal.
+- Edit modal saves via PUT to project endpoint by id.
 
-1. Split the student's combined name into:
-      - `` firstName ``
+Bulk actions:
+- Multi-select projects in table.
+- Bulk assign meeting day via multiple PUT calls.
+- Bulk assign project type via multiple PUT calls.
 
-      - `` lastName ``
-2. Map each field from the upload format into the Student model.
-3. Assign default values (e.g., null) where data is not provided.
-4. Replace the current `` students `` array with the formatted results.
-5. Update the student count.
+Upload flows:
+- Merge upload
+  - POST /api/projects with mapped CSV data and semester context
+- Replace upload
+  - Full replace path: DELETE /api/projects, then POST /api/projects
+  - Day-specific replace path handles BOTH-day downgrades and selective deletes before POST
+- Wednesday/Thursday forced upload variants are supported.
 
-This ensures the table reflects the uploaded data immediately, without needing a page refresh.
+Other controls:
+- Delete single project
+- Clear entire database (POST /api/database/reset)
+- Download project template CSV
 
+## Partners Page
 
-# Projects Page
-# Generate Teams Page
-# S.C.I.P.E Page
-# Demographics Page
-This page is where the EPICS team can generate and view charts regarding demographic data of students enrolled in EPICS, as well as upload Excel sheets to update the version of the demographic data stored in the database. Demographic data tracks gender, ethnicity, and total enrollment in all sections of EPCS since spring 2016.
+File: [pages/partners.vue](pages/partners.vue)
 
-Here is an example of what the Demographics page looks like after generating the graph:
-<img width="934" alt="EPICS demographics page" src="https://github.com/user-attachments/assets/d3698ae3-15dd-4b6c-a539-41aeef482675" />
+Purpose:
+- Manage partner organizations and contact info.
 
-You can read more about the Demographics page [here](https://github.com/UTDallasEPICS/Teambuilder/wiki/Demographics).
+Current behavior:
+- On mount, loads:
+  - GET /api/partners
+  - GET /api/semesters
+- Displays filterable table with partner name, contact, and linked project names.
+- Row selection opens modal for edit.
+- Saves edits via PUT to partner endpoint by id.
+- Supports delete of single partner.
+
+Upload flows:
+- Merge upload
+  - POST /api/partners
+- Replace upload
+  - DELETE /api/partners, then POST /api/partners
+
+Other controls:
+- Download partner template CSV
+- Clear entire database (POST /api/database/reset)
+
+## Generate Teams Page
+
+File: [pages/generate-teams.vue](pages/generate-teams.vue)
+
+Purpose:
+- Three-step workflow to create semester, activate projects, and generate teams.
+
+Current behavior:
+- On mount, loads:
+  - GET /api/semesters
+  - GET /api/projects
+  - GET /api/students?choices=true
+- Composes three cards:
+  - [components/generate-teams/NewSemesterCard.vue](components/generate-teams/NewSemesterCard.vue)
+  - [components/generate-teams/ActivateProjectsCard.vue](components/generate-teams/ActivateProjectsCard.vue)
+  - [components/generate-teams/GenerateTeamsCard.vue](components/generate-teams/GenerateTeamsCard.vue)
+
+Step 1: New semester
+- Creates semester with POST /api/semesters.
+
+Step 2: Activate projects for semester
+- Uses pick-list inactive/active model.
+- Activates selected projects by creating teams:
+  - POST /api/teams
+- Deactivates selected projects:
+  - DELETE /api/teams
+
+Step 3: Generate teams
+- Configurable algorithm options (min/max team size, returning-student priority, 3200 priority, diversity and matching toggles).
+- Generates per day:
+  - POST /api/teams/generate with semesterId, day, and config
+- Stores generated payload in local storage for Teams page continuity.
+- Navigates to /teams after generation.
+
+Validation warnings shown before generation:
+- Projects missing partner assignment.
+- Students with no valid project choices for selected day.
+
+## Teams Page
+
+File: [pages/teams.vue](pages/teams.vue)
+
+Purpose:
+- Display and manage team assignments by semester/day, export CSV, and manual member adjustments.
+
+Current behavior:
+- Loads semesters via GET /api/semesters.
+- On semester change, loads assignments from:
+  - GET /api/teams?semesterId=...
+- Builds table rows from assignment map plus team metadata.
+- Supports day tabs (All, Wednesday, Thursday).
+- Shows assignment metrics overlay (top-choice percentages, under-min teams, etc.).
+
+Editing behavior:
+- Team modal supports member move between teams and member removal.
+- Persists changes with POST /api/teams/assign.
+
+CSV behavior:
+- Export teams via POST /api/teams/export.
+- Replace teams from CSV path:
+  - If no teams exist, bootstraps teams from CSV project names via POST /api/teams.
+  - Replaces assignments after parsing and resolving students/projects.
+
+## Demographics Page
+
+File: [pages/newDemographics.vue](pages/newDemographics.vue)
+
+Purpose:
+- Componentized demographics dashboard prototype using composables and chart wrapper components.
+
+Current behavior:
+- Uses composables from demo-composables for filters, time period, upload, and chart rendering.
+- Calls GET /api/demographic with query params built from sidebar selections.
+- Renders chart via demo chart component and local chart composable.
+- Sidebar interaction and chart update are functional, but this remains a demo-oriented implementation.
+
+## S.C.I.P.E. Page
+
+File: [pages/SCIPE.vue](pages/SCIPE.vue)
+
+Purpose:
+- Discord bot operations panel for team infrastructure management.
+
+Current behavior:
+- Bot and channel operations:
+  - POST /api/discord/update-channels
+  - POST /api/discord/delete-channels
+- Role operations:
+  - POST /api/discord/assign-project-roles
+  - POST /api/discord/delete-roles
+- Diagnostics:
+  - GET /api/discord/diagnostics
+- Semester list for role assignment scope:
+  - GET /api/semesters
+- Shows detailed success/error output blocks and diagnostics summaries.
+
+## GitHub Page
+
+File: [pages/github.vue](pages/github.vue)
+
+Purpose:
+- GitHub integration management for repo creation/sync by semester.
+
+Current behavior:
+- Connection status and session controls:
+  - GET /api/github/status
+  - POST /api/github/connect
+  - POST /api/github/disconnect
+- Semester/project selection:
+  - GET /api/semesters
+  - GET /api/teams?semesterId=... (to derive team/project options)
+- Create or sync repositories:
+  - POST /api/github/create-repos with semesterId and optional projectIds
+- Displays per-team operation results including links and errors.
+
+## Navigation Notes
+
+Navigation component:
+- [components/Navbar.vue](components/Navbar.vue)
+
+Current navigation behavior:
+- Sidebar is collapsible on mobile and static on larger viewports.
+- Active-route highlighting is implemented.
+- Logo links are external images in sidebar; route links are text menu items.
+
+## Known Gaps and Legacy Notes
+
+- Several pages still include direct alert/confirm flows and local console logging patterns.
+- Generate Teams workflow depends on semester activation state and valid student choices.
+- Team editing and CSV replacement logic is complex and should be regression-tested when refactoring.
+
+## Related Documentation
+
+- API reference: [API.md](API.md)
+- Algorithm reference: [algorithms/ALGORITHM.md](algorithms/ALGORITHM.md)
+- Database reference: [DATABASE.md](DATABASE.md)
+- Bug tracker: [BUGS.md](BUGS.md)
