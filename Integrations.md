@@ -19,6 +19,6 @@ Each integration page explains:
 ## Related Docs
 
 - User workflows: [workflows/USER_WORKFLOWS.md](workflows/USER_WORKFLOWS.md)
-- Pages reference: [PAGES.md](PAGES.md)
-- API reference: [API.md](API.md)
-- Algorithm reference: [algorithms/ALGORITHM.md](algorithms/ALGORITHM.md)
+- Pages reference: [PAGES](PAGES)
+- API reference: [API](API)
+- Algorithm reference: [algorithms/ALGORITHM.md](algorithms/ALGORITHM)
