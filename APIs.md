@@ -932,7 +932,7 @@ const result = await event.context.client.student.findMany();
 
 - **Framework**: [Nuxt 3 Server Routes](https://nuxt.com/docs/guide/directory-structure/server)
 - **Database**: Prisma (see [prisma/schema.prisma](prisma/schema.prisma))
-- **Algorithm**: [ALGORITHM](ALGORITHM) - Team generation via CPSAT
+- **Algorithm**: [ALGORITHM](Algorithm) - Team generation via CPSAT
 - **Services**: [server/services/](server/services/)
 
 ---
