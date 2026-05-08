@@ -9,15 +9,15 @@ Note:
 ## Workflow List
 
 - Program Setup Workflow
-  - Page: [Program-Setup-Workflow](Program Setup Workflow)
+  - Page: [Program-Setup-Workflow](Program-Setup-Workflow)
 - Team Generation Workflow
-  - Page: [Team-Generation-Workflow](Team Generation Workflow)
+  - Page: [Team-Generation-Workflow](Team-Generation-Workflow)
 - Team Adjustment and Export Workflow
-  - Page: [Team-Adjustment-and-Export-Workflow](Team Adjustment and Export Workflow)
+  - Page: [Team-Adjustment-and-Export-Workflow](Team-Adjustment-and-Export-Workflow)
 - GitHub and Discord Provisioning Workflow
-  - Page: [Integrations-Workflow](Integrations Workflow)
+  - Page: [Integrations-Workflow](Integrations-Workflow)
 - Demographics Reporting Workflow
-  - Page: [Demographics-Workflow](Demographics Workflow)
+  - Page: [Demographics-Workflow](Demographics-Workflow)
 
 ## User Roles and Permissions
 
