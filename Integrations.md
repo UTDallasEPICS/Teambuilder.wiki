@@ -4,9 +4,9 @@ This page lists every third-party integration used by Teambuilder and links to a
 
 ## Integration List
 
-- GitHub integration: [GitHub Integration](GitHub Integration)
-- Discord integration (S.C.I.P.E.): [integrations/discord](integrations/discord)
-- Google OR-Tools CP-SAT solver: [integrations/ortools](integrations/ortools)
+- GitHub integration: [GitHub Integration](GitHub-Integration)
+- Discord integration (S.C.I.P.E.): [Discord Integration](Discord-Integration)
+- Google OR-Tools CP-SAT solver: [OR‐Tools Integration](OR‐Tools-Integration)
 
 ## What Each Page Covers
 
