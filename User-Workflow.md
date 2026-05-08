@@ -9,15 +9,15 @@ Note:
 ## Workflow List
 
 - Program Setup Workflow
-  - Page: [workflows/program-setup-workflow.md](program-setup-workflow.md)
+  - Page: [Program Setup Workflow](Program Setup Workflow)
 - Team Generation Workflow
-  - Page: [workflows/team-generation-workflow.md](team-generation-workflow.md)
+  - Page: [Team Generation Workflow](Team Generation Workflow)
 - Team Adjustment and Export Workflow
-  - Page: [workflows/team-adjustment-export-workflow.md](team-adjustment-export-workflow.md)
+  - Page: [Team Adjustment and Export Workflow](Team Adjustment and Export Workflow)
 - GitHub and Discord Provisioning Workflow
-  - Page: [workflows/integrations-workflow.md](integrations-workflow.md)
+  - Page: [Integrations Workflow](Integrations Workflow)
 - Demographics Reporting Workflow
-  - Page: [workflows/demographics-workflow.md](demographics-workflow.md)
+  - Page: [Demographics Workflow](Demographics Workflow)
 
 ## User Roles and Permissions
 
@@ -43,7 +43,7 @@ Primary pages:
 
 ## Related Docs
 
-- Page behavior reference: [PAGES.md](../PAGES.md)
-- API reference: [API.md](../API.md)
-- Database reference: [DATABASE.md](../DATABASE.md)
-- Bug tracker: [BUGS.md](../BUGS.md)
+- Page behavior reference: [PAGES](PAGES)
+- API reference: [APIs](APIs)
+- Database reference: [DATABASE](DATABASE)
+- Bug tracker: [BUGS](BUGS)
