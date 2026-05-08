@@ -264,7 +264,7 @@ Current navigation behavior:
 
 ## Related Documentation
 
-- API reference: [API.md](API.md)
-- Algorithm reference: [algorithms/ALGORITHM.md](algorithms/ALGORITHM.md)
-- Database reference: [DATABASE.md](DATABASE.md)
-- Bug tracker: [BUGS.md](BUGS.md)
+- API reference: [APIs](API)
+- Algorithm reference: [ALGORITHM](algorithms/ALGORITHM)
+- Database reference: [DATABASE](DATABASE)
+- Bug tracker: [BUGS](BUGS)
