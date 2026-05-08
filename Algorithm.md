@@ -570,5 +570,3 @@ When modifying the algorithm:
 5. **Update version** in header section
 
 ---
-
-**Last Maintained**: May 2026 | **Next Review**: August 2026
